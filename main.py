@@ -4,7 +4,7 @@ import asyncio, json, re
 from datetime import datetime, timedelta
 import os
 
-TOKEN = os.getenv("MTQ1MDg4ODY0NDQ3Nzk4MDgzNA.GM2Q6e.qRTOyCwO1w1PFb9VzSbX7akassS2BWTEYjuIYI")
+TOKEN = os.getenv("TOKEN")
 DATA_FILE = "data.json"
 
 intents = discord.Intents.default()
