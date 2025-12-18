@@ -2,8 +2,9 @@ import discord
 from discord.ext import commands, tasks
 import asyncio, json, re
 from datetime import datetime, timedelta
+import os
 
-TOKEN = "MTQ1MDg4ODY0NDQ3Nzk4MDgzNA.GXeX1z.jl6yJyZwjMvo9iAEtb09sfGad539yqwQyDSKWo"
+TOKEN = os.getenv("MTQ1MDg4ODY0NDQ3Nzk4MDgzNA.GM2Q6e.qRTOyCwO1w1PFb9VzSbX7akassS2BWTEYjuIYI")
 DATA_FILE = "data.json"
 
 intents = discord.Intents.default()
